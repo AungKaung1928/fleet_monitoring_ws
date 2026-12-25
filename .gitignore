@@ -20,6 +20,3 @@ questdb_data/
 
 # Secrets / local overrides
 .env
-
-# Local editor / assistant settings
-.claude/
